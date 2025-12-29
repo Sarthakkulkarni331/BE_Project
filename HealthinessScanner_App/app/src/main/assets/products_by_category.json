@@ -1,0 +1,26 @@
+{
+  "Bakery": [
+    {
+      "name": "Croissant",
+      "description": "Flaky buttery pastry",
+      "image": "croissant"
+    },
+    {
+      "name": "Chocolate Cake",
+      "description": "Rich chocolate flavor",
+      "image": "chocolate_cake"
+    }
+  ],
+  "Chocolates": [
+    {
+      "name": "Milk Chocolate",
+      "description": "Sweet milk-based chocolate bar",
+      "image": "milk_chocolate"
+    },
+    {
+      "name": "Dark Chocolate",
+      "description": "Low sugar, high cocoa content",
+      "image": "dark_chocolate"
+    }
+  ]
+}

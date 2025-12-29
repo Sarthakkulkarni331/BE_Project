@@ -1,0 +1,20 @@
+[
+  {
+    "category": "cold drink",
+    "name": "Lemon Mint Juice",
+    "description": "Natural juice made with lemon, mint, and honey.",
+    "image": "lemon_mint.png"
+  },
+  {
+    "category": "cold drink",
+    "name": "Coconut Water",
+    "description": "Hydrating and full of electrolytes.",
+    "image": "coconut_water.png"
+  },
+  {
+    "category": "bakery",
+    "name": "Whole Wheat Bread",
+    "description": "Bread made with 100% whole wheat, rich in fiber.",
+    "image": "whole_wheat_bread.png"
+  }
+]

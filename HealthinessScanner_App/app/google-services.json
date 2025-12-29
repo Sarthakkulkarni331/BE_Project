@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "809741291190",
+    "project_id": "healthinessscannerapp",
+    "storage_bucket": "healthinessscannerapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:809741291190:android:d8c1f8ddcadfa4ea602017",
+        "android_client_info": {
+          "package_name": "com.guru.healthinessscanner_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAR9N5EZ3a2y56uGxpZ4Q44jjzty7BsLI8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

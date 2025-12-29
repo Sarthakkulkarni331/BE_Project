@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Selected icon/text color -->
+    <item android:color="#2196F3" android:state_checked="true"/> <!-- Vibrant Blue -->
+
+    <!-- Unselected icon/text color -->
+    <item android:color="#666666" android:state_checked="false"/> <!-- Medium Gray -->
+</selector>
